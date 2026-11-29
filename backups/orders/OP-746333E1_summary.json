@@ -1,0 +1,23 @@
+{
+  "order_id": "OP-746333E1",
+  "packages": [
+    "custom_catfood:1",
+    "custom_xp:500",
+    "custom_np:10",
+    "custom_rt:1",
+    "custom_nt:2",
+    "custom_pt:6",
+    "custom_lt:1",
+    "custom_ld:200",
+    "custom_bi:200",
+    "custom_cf:200",
+    "custom_cm:400",
+    "custom_bm:300",
+    "custom_ce:600"
+  ],
+  "cats": [],
+  "country": "1",
+  "new_transfer": "OFFLINE",
+  "new_confirm": "0000",
+  "completed_at": 1795921904.4525104
+}
