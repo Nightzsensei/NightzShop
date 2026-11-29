@@ -1,0 +1,15 @@
+{
+  "order_id": "OP-ECF12550",
+  "packages": [
+    "stage_zombie",
+    "stage_sol",
+    "stage_ul",
+    "stage_zl",
+    "lt"
+  ],
+  "cats": [],
+  "country": "1",
+  "new_transfer": "OFFLINE",
+  "new_confirm": "0000",
+  "completed_at": 1795948293.5180318
+}
