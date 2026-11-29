@@ -1,0 +1,31 @@
+{
+  "order_id": "OP-25A6EC3C",
+  "packages": [
+    "catfood",
+    "bi",
+    "cat_single",
+    "forms_single",
+    "pt"
+  ],
+  "cats": [
+    "Cat",
+    "Tank Cat",
+    "Axe Cat",
+    "Cow Cat",
+    "Gross Cat",
+    "Bird Cat",
+    "Fish Cat",
+    "Lizard Cat",
+    "Titan Cat",
+    "Superfeline",
+    "Ushiwakamaru",
+    "Gaia the Creator",
+    "Kyosaka Nanaho",
+    "Daybreaker Izanagi",
+    "Izanami of Dusk"
+  ],
+  "country": "1",
+  "new_transfer": "OFFLINE",
+  "new_confirm": "0000",
+  "completed_at": 1795944719.7554872
+}
