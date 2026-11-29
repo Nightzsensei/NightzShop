@@ -1,0 +1,16 @@
+{
+  "order_id": "OP-2BE5BCCA",
+  "packages": [
+    "cat_all",
+    "ce",
+    "cf",
+    "lt",
+    "custom_ld:499",
+    "custom_bi:499"
+  ],
+  "cats": [],
+  "country": "1",
+  "new_transfer": "OFFLINE",
+  "new_confirm": "0000",
+  "completed_at": 1795917052.682542
+}
