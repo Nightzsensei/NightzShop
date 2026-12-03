@@ -1,0 +1,16 @@
+{
+  "order_id": "OP-6576A523",
+  "packages": [
+    "cat_all",
+    "stage_chapters",
+    "cat_max_all",
+    "pt",
+    "catfood",
+    "lt"
+  ],
+  "cats": [],
+  "country": "1",
+  "new_transfer": "OFFLINE",
+  "new_confirm": "0000",
+  "completed_at": 1796289180.7850118
+}
