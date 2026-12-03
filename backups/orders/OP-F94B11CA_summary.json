@@ -1,0 +1,28 @@
+{
+  "order_id": "OP-F94B11CA",
+  "packages": [
+    "cat_single",
+    "forms_single",
+    "xp",
+    "catfood",
+    "custom_pt:5"
+  ],
+  "cats": [
+    "Lone Moon Lunos",
+    "Glass Cat",
+    "Hayabusa",
+    "Daybreaker Izanagi",
+    "Detective Vigler",
+    "Agent Staal",
+    "Thundia",
+    "Dom Cat",
+    "Flower Cat",
+    "Mightycat",
+    "Maize Cat",
+    "Aku Researcher"
+  ],
+  "country": "1",
+  "new_transfer": "OFFLINE",
+  "new_confirm": "0000",
+  "completed_at": 1796292647.9625597
+}
