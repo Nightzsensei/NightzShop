@@ -1,0 +1,16 @@
+{
+  "order_id": "OP-D15EFBC1",
+  "packages": [
+    "pt",
+    "cat_max_all",
+    "cat_all",
+    "catfood",
+    "stage_chapters",
+    "lt"
+  ],
+  "cats": [],
+  "country": "1",
+  "new_transfer": "OFFLINE",
+  "new_confirm": "0000",
+  "completed_at": 1796289306.4026754
+}
