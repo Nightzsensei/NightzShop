@@ -1,0 +1,13 @@
+{
+  "order_id": "OP-0FC1DDEB",
+  "packages": [
+    "catfood",
+    "bm",
+    "custom_pt:5"
+  ],
+  "cats": [],
+  "country": "1",
+  "new_transfer": "OFFLINE",
+  "new_confirm": "0000",
+  "completed_at": 1796447165.8534586
+}
