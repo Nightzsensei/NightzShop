@@ -1,0 +1,17 @@
+{
+  "order_id": "OP-816AAEF1",
+  "packages": [
+    "cat_single",
+    "xp",
+    "np",
+    "adv_tf_special",
+    "adv_tf_rare",
+    "adv_tf_super_rare",
+    "custom_pt:5"
+  ],
+  "cats": [],
+  "country": "1",
+  "new_transfer": "OFFLINE",
+  "new_confirm": "0000",
+  "completed_at": 1796496261.4403305
+}
