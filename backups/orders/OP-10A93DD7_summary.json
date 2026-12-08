@@ -1,0 +1,28 @@
+{
+  "order_id": "OP-10A93DD7",
+  "packages": [
+    "stage_chapters",
+    "cat_all",
+    "xp",
+    "catfood",
+    "cat_max_all",
+    "np",
+    "forms_all",
+    "talents_all",
+    "rt",
+    "nt",
+    "pt",
+    "lt",
+    "bi",
+    "cf",
+    "ce",
+    "cm",
+    "bm",
+    "ld"
+  ],
+  "cats": [],
+  "country": "1",
+  "new_transfer": "OFFLINE",
+  "new_confirm": "0000",
+  "completed_at": 1796734485.2428024
+}
