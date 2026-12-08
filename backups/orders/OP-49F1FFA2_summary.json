@@ -1,0 +1,32 @@
+{
+  "order_id": "OP-49F1FFA2",
+  "packages": [
+    "stage_chapters",
+    "stage_treasure",
+    "stage_sol",
+    "stage_zombie",
+    "stage_ul",
+    "stage_zl",
+    "cat_all",
+    "xp",
+    "catfood",
+    "cat_max_all",
+    "np",
+    "talents_all",
+    "bi",
+    "cf",
+    "ce",
+    "cm",
+    "ld",
+    "bm",
+    "custom_rt:129",
+    "custom_nt:399",
+    "custom_pt:5",
+    "custom_lt:3"
+  ],
+  "cats": [],
+  "country": "1",
+  "new_transfer": "OFFLINE",
+  "new_confirm": "0000",
+  "completed_at": 1796728237.2839239
+}
