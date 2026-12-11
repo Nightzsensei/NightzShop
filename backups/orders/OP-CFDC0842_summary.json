@@ -1,0 +1,18 @@
+{
+  "order_id": "OP-CFDC0842",
+  "packages": [
+    "stage_chapters",
+    "cat_all",
+    "cat_max_all",
+    "forms_all",
+    "custom_catfood:15000",
+    "custom_xp:30000000",
+    "custom_np:500",
+    "custom_cf:128"
+  ],
+  "cats": [],
+  "country": "1",
+  "new_transfer": "OFFLINE",
+  "new_confirm": "0000",
+  "completed_at": 1796962157.5784144
+}
