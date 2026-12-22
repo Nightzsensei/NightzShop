@@ -1,0 +1,20 @@
+{
+  "order_id": "OP-725219E7",
+  "packages": [
+    "cat_all",
+    "xp",
+    "catfood",
+    "bi",
+    "ld",
+    "adv_stage_eoc_1_japan",
+    "custom_rt:30",
+    "custom_nt:60",
+    "custom_pt:5",
+    "custom_lt:2"
+  ],
+  "cats": [],
+  "country": "1",
+  "new_transfer": "OFFLINE",
+  "new_confirm": "0000",
+  "completed_at": 1797973993.8453562
+}
