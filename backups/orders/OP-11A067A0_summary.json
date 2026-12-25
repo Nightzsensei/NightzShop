@@ -1,0 +1,16 @@
+{
+  "order_id": "OP-11A067A0",
+  "packages": [
+    "catfood",
+    "rt",
+    "nt",
+    "pt",
+    "lt",
+    "custom_ld:30"
+  ],
+  "cats": [],
+  "country": "1",
+  "new_transfer": "OFFLINE",
+  "new_confirm": "0000",
+  "completed_at": 1798211751.5227425
+}
