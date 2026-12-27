@@ -1,0 +1,17 @@
+{
+  "order_id": "OP-8B58522B",
+  "packages": [
+    "nt",
+    "bi",
+    "cf",
+    "ce",
+    "xp",
+    "custom_catfood:35000",
+    "custom_rt:99"
+  ],
+  "cats": [],
+  "country": "1",
+  "new_transfer": "OFFLINE",
+  "new_confirm": "0000",
+  "completed_at": 1798362760.878554
+}
