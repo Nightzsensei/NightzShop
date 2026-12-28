@@ -1,0 +1,14 @@
+{
+  "order_id": "OP-412A907C",
+  "packages": [
+    "catfood",
+    "custom_np:1999",
+    "custom_lt:4",
+    "adv_item_mode_set"
+  ],
+  "cats": [],
+  "country": "1",
+  "new_transfer": "OFFLINE",
+  "new_confirm": "0000",
+  "completed_at": 1798450290.930091
+}
