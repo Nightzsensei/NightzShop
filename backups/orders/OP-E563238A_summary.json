@@ -1,0 +1,21 @@
+{
+  "order_id": "OP-E563238A",
+  "packages": [
+    "cat_all",
+    "cat_max_all",
+    "forms_all",
+    "talents_all",
+    "adv_stage_eoc_1",
+    "adv_stage_eoc_2",
+    "adv_stage_eoc_3",
+    "adv_stage_itf_1",
+    "adv_stage_itf_2",
+    "adv_stage_itf_3",
+    "custom_ld:199"
+  ],
+  "cats": [],
+  "country": "1",
+  "new_transfer": "OFFLINE",
+  "new_confirm": "0000",
+  "completed_at": 1798559744.6614904
+}
