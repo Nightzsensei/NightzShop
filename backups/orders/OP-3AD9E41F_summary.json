@@ -1,0 +1,24 @@
+{
+  "order_id": "OP-3AD9E41F",
+  "packages": [
+    "lt",
+    "pt",
+    "adv_stage_cotc_1",
+    "adv_stage_cotc_2",
+    "adv_stage_cotc_3",
+    "adv_treasure_eoc_1",
+    "adv_treasure_eoc_2",
+    "adv_treasure_eoc_3",
+    "adv_treasure_itf_1",
+    "adv_treasure_itf_2",
+    "adv_treasure_itf_3",
+    "adv_treasure_cotc_1",
+    "adv_treasure_cotc_2",
+    "adv_treasure_cotc_3"
+  ],
+  "cats": [],
+  "country": "1",
+  "new_transfer": "OFFLINE",
+  "new_confirm": "0000",
+  "completed_at": 1798605197.2899969
+}
