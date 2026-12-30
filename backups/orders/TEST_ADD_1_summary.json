@@ -1,0 +1,13 @@
+{
+  "order_id": "TEST_ADD_1",
+  "packages": [
+    "custom_catfood:22500",
+    "nt",
+    "custom_bi:99"
+  ],
+  "cats": [],
+  "country": "1",
+  "new_transfer": "OFFLINE",
+  "new_confirm": "0000",
+  "completed_at": 1798623741.1533592
+}
