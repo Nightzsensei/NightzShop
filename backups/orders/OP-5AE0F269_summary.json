@@ -1,0 +1,15 @@
+{
+  "order_id": "OP-5AE0F269",
+  "packages": [
+    "ce",
+    "cf",
+    "bi",
+    "custom_catfood:30000",
+    "custom_lt:4"
+  ],
+  "cats": [],
+  "country": "1",
+  "new_transfer": "OFFLINE",
+  "new_confirm": "0000",
+  "completed_at": 1798789719.7183967
+}
