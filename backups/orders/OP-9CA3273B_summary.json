@@ -1,0 +1,18 @@
+{
+  "order_id": "OP-9CA3273B",
+  "packages": [
+    "catfood",
+    "pt",
+    "lt",
+    "stage_sol",
+    "stage_ul",
+    "forms_single"
+  ],
+  "cats": [
+    "Slime Cat"
+  ],
+  "country": "1",
+  "new_transfer": "OFFLINE",
+  "new_confirm": "0000",
+  "completed_at": 1798887224.2003958
+}
